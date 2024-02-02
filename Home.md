@@ -1,2 +1,2 @@
-Welcome to the VerticalSlice-SSB wiki!
-op deze pagina gaan we kijken naar wat onze DOD is en dat is als het er even goed uit ziet als in de video en goed werkt.
+
+Welkom bij de VerticalSlice-SSB wiki! Laten we op deze pagina eens nader kijken naar onze Definition of Done (DOD). In essentie komt het erop neer dat ons doel is om ervoor te zorgen dat ons project er niet alleen goed uitziet in de video, maar ook goed functioneert. We streven ernaar dat de kwaliteit van ons werk overeenkomt met de getoonde beelden en dat het soepel en foutloos werkt. Het waarborgen van deze standaard kan het proces wel aanzienlijk verlengen, maar het is van cruciaal belang voor een succesvol eindresultaat. Laten we samenwerken om ervoor te zorgen dat onze VerticalSlice-SSB aan alle verwachtingen voldoet!
